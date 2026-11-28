@@ -1,16 +1,17 @@
 const settings = {
-  packname: '`𝐁𝐇- 𝐇𝐀𝐒𝐀𝐍 𝐗-𝐌𝐃`',
-  author: '‎',
-  botName: "`𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍`",
-  botOwner: '`𝐇𝐀𝐒𝐀𝐍 𝐌𝐀𝐇𝐌𝐔𝐃`', // Your name
-  ownerNumber: '`𝟖𝟖𝟎𝟏𝟑𝟏𝟎𝟒𝟕𝟏𝟔𝟎𝟑`', //Set your number here without + symbol, just add country code & number without any space
-  giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
-  commandMode: "public",
-  maxStoreMessages: 20, 
+  packname: 'BH HASAN X-MD',
+  author: 'BLACK HAT HASAN',
+  botName: 'BH HASAN X-MD',
+  botOwner: 'BLACK HAT HASAN',
+  // Use plain international digits only: country code followed by number.
+  ownerNumber: '8801310471603',
+  giphyApiKey: process.env.GIPHY_API_KEY || '',
+  commandMode: 'public',
+  maxStoreMessages: 20,
   storeWriteInterval: 10000,
-  description: "This is a bot for managing group commands and automating tasks.",
-  version: "3.0.7",
-  updateZipUrl: "https://github.com/blackhathasan",
+  description: 'A multi-functional WhatsApp bot built with Node.js and Baileys.',
+  version: '3.0.7',
+  updateZipUrl: 'https://github.com/blackhathasan/BH--HASAN-X-MD/archive/refs/heads/main.zip',
 };
 
 module.exports = settings;

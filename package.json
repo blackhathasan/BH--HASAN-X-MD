@@ -1,24 +1,20 @@
 {
-  "name": "`𝐁𝐇- 𝐇𝐀𝐒𝐀𝐍 𝐗-𝐌𝐃`",
+  "name": "bh-hasan-x-md",
   "version": "1.0.0",
-  "description": "WhatsApp Bot",
+  "description": "A multi-functional WhatsApp bot built with Node.js and Baileys",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
     "start:optimized": "node --max-old-space-size=512 --optimize-for-size --gc-interval=100 index.js",
-    "cleanup": "node cleanup.js",
-    "reset-session": "node reset-session.js",
-    "start:clean": "npm run cleanup && npm run start:optimized",
-    "start:fresh": "npm run reset-session && npm start",
     "install:panel": "npm install --legacy-peer-deps",
     "install:force": "npm install --force",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "docker:build": "docker build -t docker run -e SESSION_ID=$SESSION_ID BH- HASAN X-MD"
+    "test": "node --test",
+    "docker:build": "docker build -t bh-hasan-x-md ."
   },
   "keywords": [
     "whatsapp-bot"
   ],
-  "author": "",
+  "author": "BLACK HAT HASAN",
   "license": "ISC",
   "dependencies": {
     "@adiwajshing/keyed-db": "^0.2.4",
