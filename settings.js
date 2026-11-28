@@ -1,8 +1,8 @@
 const settings = {
-  packname: '𝐓𝐎𝐌 𝐏𝐑𝐈𝐌𝐄 𝐗',
+  packname: '`𝐁𝐇- 𝐇𝐀𝐒𝐀𝐍 𝐗-𝐌𝐃`',
   author: '‎',
-  botName: "𝐓𝐎𝐌 𝐏𝐑𝐈𝐌𝐄 𝐗 𝐁𝐎𝐓",
-  botOwner: '𝐏𝐑𝐎𝐅𝐄𝐒𝐒𝐎𝐑 𝐓𝐎𝐌 𝐗', // Your name
+  botName: "`𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍`",
+  botOwner: '`𝐇𝐀𝐒𝐀𝐍 𝐌𝐀𝐇𝐌𝐔𝐃`', // Your name
   ownerNumber: '8801892625209', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
   commandMode: "public",
