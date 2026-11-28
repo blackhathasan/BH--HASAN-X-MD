@@ -1,3 +1,4 @@
+
 const moment = require('moment-timezone');
 const fetch = require('node-fetch');
 
@@ -7,7 +8,7 @@ async function githubCommand(sock, chatId, message) {
     if (!res.ok) throw new Error('Error fetching repository data');
     const json = await res.json();
 
-    let txt = `*乂  TOM PRIME X BOT  乂*\n\n`;
+    let txt = `*乂  𝐁𝐇- 𝐇𝐀𝐒𝐀𝐍 𝐗-𝐌𝐃  乂*\n\n`;
     txt += `✩  *Name* : ${json.name}\n`;
     txt += `✩  *Watchers* : ${json.watchers_count}\n`;
     txt += `✩  *Size* : ${(json.size / 1024).toFixed(2)} MB\n`;
@@ -15,10 +16,9 @@ async function githubCommand(sock, chatId, message) {
     txt += `✩  *URL* : ${json.html_url}\n`;
     txt += `✩  *Forks* : ${json.forks_count}\n`;
     txt += `✩  *Stars* : ${json.stargazers_count}\n\n`;
-    txt += `📺 *YouTube:* https://youtube.com/@saycotom\n\n`;
-    txt += `💥 *Powered by TOM PRIME X*`;
+    txt += `💥 *Powered by 𝐁𝐇- 𝐇𝐀𝐒𝐀𝐍 𝐗-𝐌𝐃*`;
 
-    const myNewPic = 'https://i.postimg.cc/KjB0QNtn/1000086494.png';
+    const myNewPic = 'https://res.cloudinary.com/dqqyvozdw/image/upload/v1795874866/j4mycpoiyot6ug6nkpih.png';
 
     await sock.sendMessage(chatId, { 
         image: { url: myNewPic }, 
