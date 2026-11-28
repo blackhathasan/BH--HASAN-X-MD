@@ -17,14 +17,14 @@
 </p>
 
 <p align="center">
-  <b>𝐂𝐍𝐆 𝐌𝐎𝐑𝐄 𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍</b> is a multi-functional WhatsApp bot built with Node.js and Baileys, designed to make your digital experience easier and more stylish.
+  <b>𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍</b> is a multi-functional WhatsApp bot built with Node.js and Baileys, designed to make your digital experience easier and more stylish.
 </p>
 
 ---
 
 ### 🚀 **𝐐𝐔𝐈𝐂𝐊 𝐂𝐎𝐍𝐍𝐄𝐂𝐓**
 
-- **Bot Name:** 𝐂𝐍𝐆 𝐌𝐎𝐑𝐄 𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍
+- **Bot Name:** 𝐄𝐖𝐑 𝐇𝐀𝐒𝐀𝐍
 - **Owner:** 𝐇𝐀𝐒𝐀𝐍 𝐌𝐀𝐇𝐌𝐔𝐃
 - **Owner Number:** 8801310471603
 - **Developer:** 𝐁𝐋𝐀𝐂𝐊 𝐇𝐀𝐓 𝐇𝐀𝐒𝐀𝐍
@@ -74,7 +74,7 @@
 3. **Configure your Bot Information**
 
 ```env
-BOT_NAME     = CNG MORE EWR HASAN
+BOT_NAME     = EWR HASAN
 BOT_OWNER    = HASAN MAHMUD
 DEVELOPER    = BLACK HAT HASAN
 OWNER_NUMBER = "8801310471603"
